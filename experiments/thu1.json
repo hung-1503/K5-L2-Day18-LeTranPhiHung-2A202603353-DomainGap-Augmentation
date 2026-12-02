@@ -1,0 +1,10 @@
+{
+  "note": "Thêm 200 ảnh mô phỏng để kiểm tra liệu dữ liệu trộn có cải thiện AP50 trên ảnh thật so với real_only.",
+  "real": 1,
+  "synth": {"count": 200},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
